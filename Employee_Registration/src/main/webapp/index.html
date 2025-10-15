@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<style>
+ body{
+    background-image: linear-gradient(to right, #4facfe 0%, #00f2fe 100%);
+ }
+ fieldset{
+    background-image: linear-gradient(to top, #0ba360 0%, #3cba92 100%);
+ }
+ #heading{
+  color: white;
+  font-size: 2rem;
+ }
+</style>
+</head>
+<body>
+<form action="app1" method="post">
+  <fieldset>
+    <legend id="heading">Employee Registration</legend>
+    <br><br>
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" name="name" placeholder="Enter your Full name">
+    <br><br>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="Enter your Email Address">
+    <br><br>
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" placeholder="Enter your Password">
+    <br><br>
+    <label for="phone">Contact No:</label>
+    <input type="tel" id="phone" name="phone" placeholder="Enter your phoneno">
+    <br><br>
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female
+    <input type="radio" name="gender" value="other"> Other
+    <br><br>
+    <label>Job Desc:</label>
+    <select name="job">
+      <option>--choose Option--</option>
+      <option>Java Developer</option>
+      <option>Full-stack Developer</option>
+      <option>Web Developer</option>
+      <option>Cloud based Engineer</option>
+    </select>
+    <br><br>
+    <button type="submit">Submit</button>
+    <br><br>
+  </fieldset>
+</form>
+
+</body>
+</html>
